@@ -1,4 +1,4 @@
-The RShiny App provides a user-friendly interface for using the R package HIVBackCalc to estimate undiagnosed HIV from testing history data. The [instruction manual](https://github.com/hivbackcalc/package1.0/wiki/RShiny-Instruction-Manual) provides more detailed information. Two main options are available:
+The RShiny App provides a user-friendly interface for using the R package HIVBackCalc to estimate undiagnosed HIV from testing history data. The [instruction manual](https://github.com/netterie/HIVBackCalc_App/blob/master/Instruction%20Manual/HIVBackCalc%20Manual_1.Rmd) provides more detailed information. Two main options are available:
 
 **1. Run the app from RShiny's web server**
 
@@ -10,4 +10,4 @@ The site includes a sample dataset. Users may also upload their own data but dat
 
 **2. Run the app from a local machine**
 
-The app can also be run on a local machine by installing R and RStudio and loading the app via GitHub. Installation instructions are available in the [instruction manual](https://github.com/hivbackcalc/package1.0/wiki/RShiny-Instruction-Manual).
+The app can also be run on a local machine by installing R and RStudio and loading the app via GitHub. Installation instructions are available in the [instruction manual](https://github.com/netterie/HIVBackCalc_App/blob/master/Instruction%20Manual/HIVBackCalc%20Manual_1.Rmd).
