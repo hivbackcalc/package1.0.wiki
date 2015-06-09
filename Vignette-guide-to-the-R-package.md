@@ -83,7 +83,7 @@ plot(TIDs, intLength=diagInterval,
      cases = c('Base Case', 'Upper Bound'))
 ```
 
-![](Introduction_files/figure-markdown_github/unnamed-chunk-6-1.png)
+![](https://raw.githubusercontent.com/hivbackcalc/package1.0/master/HIVBackCalc/vignettes/Introduction_files/figure-html/unnamed-chunk-6-1.png)
 
 The spike in density at 18 years for the **Upper Bound** TID reflects the assumption we made for the cases that were diagnosed at their first test.
 
@@ -134,7 +134,7 @@ plot(incidenceBase, case='Base Case')
 plot(incidenceUpper, case='Upper Bound')
 ```
 
-<img src="Introduction_files/figure-markdown_github/unnamed-chunk-11-1.png" title="" alt="" width="325px" /><img src="Introduction_files/figure-markdown_github/unnamed-chunk-11-2.png" title="" alt="" width="325px" />
+<img src="https://raw.githubusercontent.com/hivbackcalc/package1.0/master/HIVBackCalc/vignettes/Introduction_files/figure-html/unnamed-chunk-11-1.png" title="" alt="" width="325px" /><img src="https://raw.githubusercontent.com/hivbackcalc/package1.0/master/HIVBackCalc/vignettes/Introduction_files/figure-html/unnamed-chunk-11-2.png" title="" alt="" width="325px" />
 
 While the TIDs for the two cases are quite distinct, the incidence estimates are almost identical. This is because the diagnosis counts are relatively stable, and the TIDs are constant, not year-specific (this assumption was tested in the paper). Together, this implies that incidence is approximately equal to diagnosed cases, and both TID cases will conform to this incidence estimate. The impact of the different TID assumptions is just to recalibrate the fraction of prevalent infections that are diagnosed at any point in time. People have been undiagnosed for longer in the upper bound case, so the observed diagnoses in this case are estimated to have a greater fraction of persons whose time of infection was further in the past. This in turn will generate a higher fraction of recently infected persons who are undiagnosed, as we see next.
 
@@ -182,7 +182,7 @@ Plotting the results object will panel the incidence and undiagnosed estimates w
 plot(results)
 ```
 
-<img src="Introduction_files/figure-markdown_github/unnamed-chunk-16-1.png" title="" alt="" style="display: block; margin: auto;" />
+<img src="https://raw.githubusercontent.com/hivbackcalc/package1.0/master/HIVBackCalc/vignettes/Introduction_files/figure-html/unnamed-chunk-16-1.png" title="" alt="" style="display: block; margin: auto;" />
 
 Direct Calculation Assuming Constant Incidence
 ----------------------------------------------
