@@ -15,6 +15,6 @@ To load the package, type the following in R:
 
 ## Vignette
 
-The vignette guides you through a sample analysis. You may view it using the Vignette tab in this Wiki or from the loaded package by typing
+The vignette guides you through a sample analysis. You may view it using the [vignette tab](https://github.com/hivbackcalc/package1.0/wiki/Vignette-guide-to-the-R-package) in this Wiki or from the loaded package by typing
 
     vignette('Introduction', package='HIVBackCalc')
