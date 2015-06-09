@@ -1,16 +1,18 @@
 Follow the installation instructions below to load the HIVBackCalc R package. The package includes [a vignette](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxoaXZiYWNrY2FsY3xneDo3MGFjZDEzODExM2ZhYTlj) that guides new users through the package features. 
 
-## Installation instructions
+## Installing the package
 
-Download the .tar.gz (Mac OS X, Linux) or .zip file into a directory. 
+#### On Windows
 
-### On Windows
+Download hivbackcalc_1.02.zip into a directory.
 
 Open R in that directory and type
 
     install.packages('HIVBackCalc_1.02.zip', repos=NULL)
 
-### On Mac OS X or Linux
+#### On Mac OS X or Linux
+
+Download hivbackcalc_1.02.tar.gz into a directory.
 
 Open R in that directory and type
 
@@ -24,7 +26,7 @@ On Mac OS X, you may need to include the argument type='source', e.g.
 
 To load the package, type the following in R:
 
-   library(HIVBackCalc)
+    library(HIVBackCalc)
 
 ## Vignette
 
