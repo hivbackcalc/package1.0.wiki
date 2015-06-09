@@ -2,25 +2,10 @@ Follow the installation instructions below to load the HIVBackCalc R package. Th
 
 ## Installing the package
 
-#### On Windows
+The package is hosted on GitHub and can be installed using the [devtools package](https://github.com/hadley/devtools) by typing the following in R:
 
-Download hivbackcalc_1.02.zip into a directory.
-
-Open R in that directory and type
-
-    install.packages('HIVBackCalc_1.02.zip', repos=NULL)
-
-#### On Mac OS X or Linux
-
-Download hivbackcalc_1.02.tar.gz into a directory.
-
-Open R in that directory and type
-
-    install.packages('HIVBackCalc_1.02.tar.gz', repos=NULL)
-
-On Mac OS X, you may need to include the argument type='source', e.g.
-
-    install.packages('HIVBackCalc_1.02.tar.gz', repos=NULL, type='source')
+    if (!require("devtools")) install.packages("devtools")
+    devtools::install_github("statnet/EpiModel.hpc", build_vignettes = TRUE)
 
 ## Loading the package
 
