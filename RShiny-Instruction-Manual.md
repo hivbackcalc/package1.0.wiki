@@ -1,13 +1,3 @@
----
-title: "HIVBackCalc"
-author: "Martina Morris, Jeanette Birnbaum, Ian Fellows and Deven T. Hamilton"
-date: "`r Sys.Date()`"
-output: rmarkdown::html_vignette
-vignette: >
-  %\VignetteIndexEntry{Vignette Title}
-  %\VignetteEngine{knitr::rmarkdown}
-  \usepackage[utf8]{inputenc}
----
 
 # Contents
 
