@@ -1,0 +1,1 @@
+Available [here](https://github.com/netterie/HIVBackCalc_App/blob/master/Instruction%20Manual/HIVBackCalc%20Manual_1.Rmd). 
