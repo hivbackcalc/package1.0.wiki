@@ -6,4 +6,4 @@ An overview of the method and application to MSM in King County is available [he
 
 The GitHub repository for the package code is available [here](https://github.com/hivbackcalc/package1.0).
 
-Users may implement the method in R using the [HIVBackCalc package](https://github.com/hivbackcalc/package1.0/wiki/Install-the-R-package), for those unfamiliar with R, access the package through an [RShiny user interface](https://github.com/hivbackcalc/package1.0/wiki/Use-the-RShiny-app). 
+Users may implement the method in R using the [HIVBackCalc package](https://github.com/hivbackcalc/package1.0/wiki/Install-the-R-package), or for those unfamiliar with R, access the package through an [RShiny user interface](https://github.com/hivbackcalc/package1.0/wiki/Use-the-RShiny-app). 
